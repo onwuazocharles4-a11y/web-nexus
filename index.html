@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web-Nexus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <svg width="60" height="60" viewBox="0 0 60 60">
+                <!-- Globe background -->
+                <defs>
+                    <radialGradient id="globeGradient" cx="35%" cy="35%">
+                        <stop offset="0%" style="stop-color:#66BB6A;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#2E7D32;stop-opacity:1" />
+                    </radialGradient>
+                </defs>
+                <!-- Main sphere -->
+                <circle cx="30" cy="30" r="28" fill="url(#globeGradient)" stroke="#1B5E20" stroke-width="1.5"/>
+                <!-- Highlight on globe -->
+                <ellipse cx="22" cy="22" rx="8" ry="8" fill="white" opacity="0.2"/>
+                <!-- Grid lines for globe effect -->
+                <circle cx="30" cy="30" r="28" fill="none" stroke="#1B5E20" stroke-width="0.5" opacity="0.3"/>
+                <ellipse cx="30" cy="30" rx="28" ry="10" fill="none" stroke="#1B5E20" stroke-width="0.5" opacity="0.3"/>
+                <!-- Letter N inside -->
+                <text x="30" y="38" text-anchor="middle" fill="white" font-size="22" font-family="Arial, sans-serif" font-weight="bold" opacity="0.95">N</text>
+            </svg>
+            <h1>Web-Nexus</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#" id="login-link">Login</a></li>
+                <li><a href="#" id="signup-link">Sign Up</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h2>Welcome to Web-Nexus</h2>
+            <p>Your one-stop solution for custom websites and pre-built web solutions. Get your dream website in just 4 days!</p>
+            <a href="#services" class="cta-button">Explore Services</a>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <div class="service-container">
+                <div class="service" id="custom-service">
+                    <h3>Custom Website Creation</h3>
+                    <p>Describe your idea, and we'll build your perfect website from scratch. Delivery in 4 days.</p>
+                    <button class="service-btn" id="custom-btn">Request Custom Website</button>
+                </div>
+                <div class="service" id="premade-service">
+                    <h3>Pre-Made Websites</h3>
+                    <p>Choose from our collection of ready-to-use websites. Instant delivery, affordable prices.</p>
+                    <button class="service-btn" id="premade-btn">Browse Pre-Made Websites</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+            <p>Have questions? Reach out to us!</p>
+            <form id="contact-form">
+                <label for="contact-name">Name:</label>
+                <input type="text" id="contact-name" required>
+                
+                <label for="contact-email">Email:</label>
+                <input type="email" id="contact-email" required>
+                
+                <label for="contact-message">Message:</label>
+                <textarea id="contact-message" required></textarea>
+                
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <!-- Modals -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login</h2>
+            <form id="login-form">
+                <label for="login-email">Email:</label>
+                <input type="email" id="login-email" required>
+                
+                <label for="login-password">Password:</label>
+                <input type="password" id="login-password" required>
+                
+                <button type="submit">Login</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="signup-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Sign Up</h2>
+            <form id="signup-form">
+                <label for="signup-name">Name:</label>
+                <input type="text" id="signup-name" required>
+                
+                <label for="signup-email">Email:</label>
+                <input type="email" id="signup-email" required>
+                
+                <label for="signup-password">Password:</label>
+                <input type="password" id="signup-password" required>
+                
+                <button type="submit">Sign Up</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="custom-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Request Custom Website</h2>
+            <form id="custom-form">
+                <label for="custom-name">Your Name:</label>
+                <input type="text" id="custom-name" required>
+                
+                <label for="custom-email">Email:</label>
+                <input type="email" id="custom-email" required>
+                
+                <label for="custom-description">Describe your website idea:</label>
+                <textarea id="custom-description" placeholder="E.g., I want an e-commerce site for selling handmade crafts..." required></textarea>
+                
+                <button type="submit">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="premade-modal" class="modal">
+        <div class="modal-content large">
+            <span class="close">&times;</span>
+            <h2>Pre-Made Websites</h2>
+            <div class="premade-list">
+                <div class="premade-item">
+                    <h3>Portfolio Website</h3>
+                    <p>Perfect for freelancers and creatives. Includes sections for work, about, and contact.</p>
+                    <p class="price">$99</p>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+                <div class="premade-item">
+                    <h3>Business Landing Page</h3>
+                    <p>Simple and professional landing page for small businesses.</p>
+                    <p class="price">$79</p>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+                <div class="premade-item">
+                    <h3>Blog Template</h3>
+                    <p>Ready-to-use blog with categories, search, and responsive design.</p>
+                    <p class="price">$149</p>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+                <div class="premade-item">
+                    <h3>E-commerce Starter</h3>
+                    <p>Basic online store template with product listings and cart functionality.</p>
+                    <p class="price">$199</p>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Web-Nexus. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
